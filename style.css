@@ -1,0 +1,143 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0c0c0c;
+  color: #d6d6d6;
+  font-family: "Lora", Georgia, serif;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+h1, h2, .btn-red, .btn-outline, .nav-main a {
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+h1 { font-size: 30px; color: white; }
+h2 { font-size: 20px; font-weight: 400; color: #e2012d; }
+strong { color: white; }
+
+/* ---------- Container: full width on mobile, centered on larger screens ---------- */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+/* ---------- Navigation ---------- */
+.nav-main ul {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 0 0 30px;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-main a {
+  color: #d6d6d6;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-main a:hover {
+  color: #e2012d;
+}
+
+/* ---------- Cards ---------- */
+.card-dark {
+  margin-bottom: 30px;
+  padding: 25px 30px;
+  background: #181818;
+  border-top: 3px solid #e2012d;
+  box-shadow: 0 0 24px rgba(226, 1, 45, 0.12);
+}
+
+.card-profile {
+  padding-bottom: 45px;
+}
+
+/* ---------- Image ---------- */
+#img-profile {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.img-shadowed {
+  border: 3px solid #e2012d;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Buttons ---------- */
+.btn-red, .btn-outline {
+  display: inline-block;
+  margin: 10px 5px 0;
+  padding: 12px 20px;
+  border: 2px solid #e2012d;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn-red {
+  background: #e2012d;
+  color: white;
+}
+
+.btn-red:hover {
+  background: white;
+  border-color: white;
+  color: #0c0c0c;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #e2012d;
+}
+
+.btn-outline:hover {
+  background: #e2012d;
+  color: white;
+}
+
+/* ---------- Years list ---------- */
+.list-years {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 24px;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-weight: 700;
+}
+
+/* ---------- Footer ---------- */
+.footer-main {
+  font-size: 14px;
+  color: #777;
+}
+
+/* ---------- Larger screens ---------- */
+@media (min-width: 768px) {
+  body { font-size: 19px; }
+  h1 { font-size: 36px; }
+  .container { padding-top: 40px; }
+  .card-dark { padding: 35px 45px; }
+}
